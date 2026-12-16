@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="assets/banner.png" width="100%" alt="Raj Kamal - Cybersecurity and AI Systems">
+</div>
 ## Hi there 👋
 
 <!--
